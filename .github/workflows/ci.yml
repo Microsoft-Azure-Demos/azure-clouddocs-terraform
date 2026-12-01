@@ -121,6 +121,6 @@ jobs:
           # Update the existing Container App with the newly pushed image
           # The Git commit SHA identifies the exact image version to deploy
           az containerapp update \
-            --resource-group ci-cd-demo-rg \
+            --resource-group ci-clouddocs-rg \
             --name clouddocs-app \
             --image awudi18acr.azurecr.io/clouddocs:${{ github.sha }}

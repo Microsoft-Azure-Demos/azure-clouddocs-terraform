@@ -1,7 +1,7 @@
 variable "resource_group_name" {
   description = "Resource group that contains the CloudDocs resources."
   type        = string
-  default     = "ci-cd-demo-rg"
+  default     = "ci-clouddocs-rg"
 }
 
 variable "location" {
