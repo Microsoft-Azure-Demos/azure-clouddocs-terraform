@@ -88,10 +88,20 @@ variable "github_repository_owner" {
   default     = "Microsoft-Azure-Demos"
 }
 
+variable "github_repository_owner_id" {
+  description = "Immutable GitHub organization or user ID included in the OIDC subject."
+  type        = string
+}
+
 variable "github_repository_name" {
   description = "GitHub repository name for the OIDC subject."
   type        = string
   default     = "azure-clouddocs-terraform"
+}
+
+variable "github_repository_id" {
+  description = "Immutable GitHub repository ID included in the OIDC subject."
+  type        = string
 }
 
 variable "github_default_branch" {

@@ -325,7 +325,7 @@ terraform output github_actions_tenant_id
 terraform output azure_subscription_id
 ```
 
-Create the three corresponding GitHub Actions repository secrets: `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, and `AZURE_SUBSCRIPTION_ID`. The repository and branch for the federated credential are configured in `dev/terraform.tfvars`; no client secret is stored.
+Create the three corresponding GitHub Actions repository secrets: `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, and `AZURE_SUBSCRIPTION_ID`. The repository name, immutable owner/repository IDs, and branch for the federated credential are configured in `dev/terraform.tfvars` to match GitHub's OIDC subject; no client secret is stored.
 
 ---
 

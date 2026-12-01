@@ -90,7 +90,7 @@ resource "azuread_application_federated_identity_credential" "github_main" {
   description    = "GitHub Actions OIDC credential for pushes to the main branch"
   audiences      = ["api://AzureADTokenExchange"]
   issuer         = "https://token.actions.githubusercontent.com"
-  subject        = "repo:${var.github_repository_owner}/${var.github_repository_name}:ref:refs/heads/${var.github_default_branch}"
+  subject        = "repo:${var.github_repository_owner}@${var.github_repository_owner_id}/${var.github_repository_name}@${var.github_repository_id}:ref:refs/heads/${var.github_default_branch}"
 }
 
 resource "azurerm_role_assignment" "github_acr_push" {
