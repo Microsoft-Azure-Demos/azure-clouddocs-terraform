@@ -296,7 +296,7 @@ azure-clouddocs-terraform/
 │   ├── terraform-structure.md
 │   ├── deployment-guide.md
 │   ├── identity-and-security.md
-│   └── screenshots/
+│   └── screenshot/
 │
 ├── .gitignore
 └── README.md
@@ -342,6 +342,8 @@ The following documents provide additional technical details and implementation 
 This project demonstrates how Terraform can be used to manage an existing cloud application infrastructure through a modular and reusable Infrastructure as Code approach.
 
 It establishes a clear separation between infrastructure provisioning and application delivery while implementing identity-based authentication and authorization across Azure resources.
+
+Implementation screenshots are available in the [screenshot folder](../documentation/screenshot/).
 
 The resulting solution provides:
 
