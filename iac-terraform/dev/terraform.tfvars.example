@@ -1,0 +1,23 @@
+# Copy to terraform.tfvars and adjust values for your Azure deployment.
+# These settings contain identifiers and configuration only, not credentials.
+resource_group_name            = "ci-clouddocs-rg"
+location                       = "Germany West Central"
+storage_account_name           = "gamorcicd"
+storage_container_name         = "documents"
+storage_replication_type       = "RAGRS"
+managed_identity_name          = "clouddocs-acr-identity"
+acr_name                       = "awudi18acr"
+acr_resource_group_name        = "acr_rg"
+container_app_name             = "clouddocs-app"
+application_version            = "1.0.0"
+container_app_environment_name = "clouddocs-env"
+log_analytics_workspace_name   = "clouddocs-law"
+github_actions_app_name        = "github-clouddocs-cicd"
+github_repository_owner        = "Microsoft-Azure-Demos"
+github_repository_owner_id     = "SEE DEPLOYMENT GUIDE"
+github_repository_name         = "azure-clouddocs-terraform"
+github_repository_id           = "SEE DEPLOYMENT GUIDE"
+github_default_branch          = "main"
+
+# Optional override when creating the app; use an image tag that exists in ACR.
+# container_image = "awudi18acr.azurecr.io/clouddocs:<commit-sha>"

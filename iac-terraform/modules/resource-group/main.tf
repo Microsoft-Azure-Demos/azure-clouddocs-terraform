@@ -4,6 +4,6 @@ resource "azurerm_resource_group" "this" {
   location = var.selected_region
 
   lifecycle {
-    prevent_destroy = true
+    prevent_destroy = false
   }
 }

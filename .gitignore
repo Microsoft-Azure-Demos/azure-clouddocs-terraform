@@ -30,7 +30,8 @@ crash.*.log
 .DS_Store
 Thumbs.db
 
-#tfvars 
-.tfvars
+# Terraform variable values are local; keep checked-in examples.
+*.tfvars
+!*.tfvars.example
 
 
